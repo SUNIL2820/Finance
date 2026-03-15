@@ -1,0 +1,19 @@
+package com.example.Finance.dto;
+
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.PositiveOrZero;
+import lombok.*;
+
+import java.math.BigDecimal;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class BudgetUpdateActualRequest {
+
+    @NotNull
+    @PositiveOrZero
+    private BigDecimal actualAmount;
+}
